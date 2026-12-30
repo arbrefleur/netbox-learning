@@ -5,7 +5,7 @@ charset-normalizer==3.3.0
 colorama==0.4.6
 cryptography==46.0.7
 future==0.18.3
-idna==3.7
+idna==3.15
 Jinja2==3.1.5
 junos-eznc==2.6.8
 lxml==4.9.3
